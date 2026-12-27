@@ -14,7 +14,7 @@ Vektör analizini hiçbir şey bilmediğin varsayılarak sırayla anlatan ders s
 - Koordinat sistemleri, doğru ve düzlem denklemleri
 - Uzay eğrileri ve TNB çatısı, yüzeyler ve alan elemanı
 - Gradyan, diverjans, rotasyonel; eğrisel koordinatlar
-- Çizgi ve yüzey integralleri, integral teoremleri; sınav hazırlığı ve formül kâğıdı
+- Çizgi ve yüzey integralleri, integral teoremleri; soru tipleri, deneme ve formül kâğıdı
 
 ## Kullanım
 
